@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Game</title>
+    <link rel="stylesheet" href="./css/output.css" />
+    <link rel="stylesheet" href="./css/start.css" />
+  </head>
+
+  <body class="bg-sky-400 min-h-screen flex items-center justify-center p-4">
+    <div id="startScreen" class="flex flex-col items-center gap-6">
+      <h2 class="text-5xl font-bold text-indigo-800">Math Game</h2>
+      <p class="text-2xl font-bold text-yellow-400 text-center">
+        Yosh bolalar uchun ajoyib o`yin
+      </p>
+      <button
+        id="startBtn"
+        class="bg-red-500 px-2 py-3 rounded-lg text-yellow-400 text-xl font-bold">
+        Start Game
+      </button>
+    </div>
+
+    <div id="gameScreen" class="hidden flex-col items-center">
+      <div class="flex flex-col items-center mb-4">
+        <h2 class="text-purple-900 font-bold text-5xl mb-2">Math Game</h2>
+
+        <div
+          id="question"
+          class="text-yellow-400 text-5xl font-extrabold text-center"></div>
+      </div>
+
+      <div class="flex gap-6 mb-6">
+        <div
+          class="bg-rose-500 rounded-lg px-4 py-2 text-yellow-300 flex gap-2">
+          <span>👌 -</span>
+          <span id="correctCount">0</span>
+        </div>
+
+        <div class="bg-rose-500 rounded-lg px-4 py-2 text-yellow-300">
+          <span id="timer">8s</span>
+        </div>
+
+        <div
+          class="bg-rose-500 rounded-lg px-4 py-2 text-yellow-300 flex gap-2">
+          <span>😔 -</span>
+          <span id="wrongCount">0</span>
+        </div>
+      </div>
+
+      <div id="grid" class="grid grid-cols-4 rounded-lg shadow-lg"></div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
